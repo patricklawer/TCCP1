@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All Products | TPPC</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    :root {
+      --tppc-primary: #003366;
+      --tppc-secondary: #e63946;
+    }
+    .navbar { background-color: var(--tppc-primary); }
+    .navbar .nav-link { color: #fff !important; font-weight: 600; }
+    .navbar .nav-link.active, .navbar .nav-link:hover { color: var(--tppc-secondary) !important; }
+
+    /* Banner */
+    .hero-banner {
+      background: url("img/products-banner.jpg") no-repeat center center/cover;
+      height: 250px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+    }
+
+    /* Product cards */
+    .product-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .product-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+    .product-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+    .product-card h6 {
+      font-weight: 600;
+      padding: 12px;
+      margin: 0;
+      background: #f8f9fa;
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: #ccc;
+    }
+    footer h5 {
+      color: #fff;
+      margin-bottom: 15px;
+    }
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: var(--tppc-secondary);
+    }
+    footer .bi {
+      transition: color 0.3s;
+    }
+    footer .bi:hover {
+      color: var(--tppc-secondary);
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">TPPC</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <nav class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="get-orders.html">Get Orders</a></li>
+        <li class="nav-item"><a class="nav-link" href="get-quotes.html">Get Quotes</a></li>
+        <li class="nav-item"><a class="nav-link active" href="all-products.html">All Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="get-guided.html">Guided</a></li>
+        <li class="nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact-us.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Banner -->
+<!-- Hero Banner -->
+<section class="hero-banner text-center py-5">
+  <h1 class="fw-bold rainbow-text">Our Products</h1>
+</section>
+
+<!-- CSS -->
+<style>
+.hero-banner {
+  background: url('img/banner-bg.jpg') center/cover no-repeat;
+  color: white;
+}
+
+.rainbow-text {
+  font-size: 3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  animation: neonBlink 2s infinite alternate;
+}
+
+@keyframes neonBlink {
+  0%   { color: #ff0000; text-shadow: 0 0 10px #ff0000; }
+  20%  { color: #ff7300; text-shadow: 0 0 10px #ff7300; }
+  40%  { color: #fffb00; text-shadow: 0 0 10px #fffb00; }
+  60%  { color: #48ff00; text-shadow: 0 0 10px #48ff00; }
+  80%  { color: #00ffd5; text-shadow: 0 0 10px #00ffd5; }
+  100% { color: #ff00f2; text-shadow: 0 0 10px #ff00f2; }
+}
+</style>
+
+
+<!-- Product List -->
+<div class="container py-5">
+  <h2 class="text-center fw-bold mb-4">Product List</h2>
+  <div class="product-list">
+
+    <div class="product-card">
+      <img src="img/portfolio/banner.png" alt="Banners">
+      <h6>Banners</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/booklet.png" alt="Booklets">
+      <h6>Booklets</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/Banner.jpg" alt="Bookmarks">
+      <h6>Bookmarks</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/brochure.png" alt="Brochures">
+      <h6>Brochures</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/calendar.png" alt="Calendars">
+      <h6>Calendars</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/call_cards.png" alt="Cards">
+      <h6>Cards</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/catalog.png" alt="Catalogs">
+      <h6>Catalogs</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/call_cards.png" alt="Cards">
+      <h6>CD Covers</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/t shirt.png" alt="Corporate Printing">
+      <h6>Corporate Printing</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/Packaging.jpg" alt="Custom Printing">
+      <h6>Custom Printing</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/Flyers.jpg" alt="Printing">
+      <h6>Digital Printing</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/notepad.png" alt="Door Hangers">
+      <h6>Door Hangers</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/envelope.png" alt="Envelopes">
+      <h6>Envelopes</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/folder.png" alt="File Folders">
+      <h6>File Folders</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/mug print.png" alt="Forms">
+      <h6>Forms</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/id card.png" alt="identity Cards">
+      <h6>ID Cards</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/invite_card.png" alt="Invitation Cards">
+      <h6>Invitation Cards</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/mouse pad.png" alt="Labels">
+      <h6>Labels</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/pen printing.png" alt="Large Posters">
+      <h6>Large Posters</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/Invites.jpg" alt="Letterheads">
+      <h6>Letterheads</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/packaging.jpg" alt="Packaging">
+      <h6>Packaging</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/cd cover.png" alt="Postcards">
+      <h6>Postcards</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/ticket.png" alt="Stationery">
+      <h6>Stationery</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/corporqte printing.png" alt="Stickers">
+      <h6>Stickers</h6>
+    </div>
+
+    <!-- <div class="product-card">
+      <img src="img/portfolio/t shirt.png" alt="T-Shirts">
+      <h6>T-Shirts</h6>
+    </div>
+
+    <div class="product-card">
+      <img src="img/portfolio/vinyl banner.png" alt="Vinyl Banners">
+      <h6>Vinyl Banners</h6>
+    </div> -->
+
+  </div>
+</div>
+
+
+<!-- Footer -->
+<footer class="py-5 mt-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <h5>Contact Us</h5>
+        <p>
+          <strong>Address:</strong> Alajo, Adjacent Fon Papers<br>
+          <strong>Mail:</strong> P.O. Box MD 335, Madina, Accra-Ghana<br>
+          <strong>Phone:</strong> +233 244 470 246 / 209 631 509<br>
+          <strong>Email:</strong> 
+          <a href="mailto:info@theprintpalaceconsult.com">info@theprintpalaceconsult.com</a>
+        </p>
+      </div>
+      <div class="col-md-4">
+        <h5>Follow Us</h5>
+        <a href="https://www.facebook.com/ppgghana" class="me-3"><i class="bi bi-facebook fs-4"></i></a>
+        <a href="#" class="me-3"><i class="bi bi-twitter fs-4"></i></a>
+        <a href="#" class="me-3"><i class="bi bi-linkedin fs-4"></i></a>
+        <a href="#"><i class="bi bi-rss fs-4"></i></a>
+      </div>
+      <div class="col-md-4">
+        <h5>About Us</h5>
+        <p>At TPPC, we say: if you can think it, we can print it. Whatever your printing requirements, we deliver with excellence and creativity.</p>
+      </div>
+    </div>
+    <div class="text-center mt-4">
+      <small>&copy; 2025 The Print Palace Consult. All Rights Reserved. Powered by GodzillaNetworks.</small>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

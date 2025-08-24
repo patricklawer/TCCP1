@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Place an order with The Print Palace Consult - Flyers, Banners, Packaging, Invites, and more.">
+  <title>Place Your Order | The Print Palace Consult</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    :root {
+      --tppc-primary: #003366;
+      --tppc-secondary: #e63946;
+    }
+    .navbar { background-color: var(--tppc-primary); }
+    .navbar .nav-link { color: #fff !important; font-weight: 600; }
+    .navbar .nav-link:hover { color: var(--tppc-secondary) !important; }
+    .form-section { padding-top: 120px; padding-bottom: 60px; position: relative; }
+    .form-control, .form-select { border-radius: 8px; }
+    .btn-primary { background-color: var(--tppc-primary); border: none; }
+    .btn-primary:hover { background-color: var(--tppc-secondary); }
+    footer { background-color: var(--tppc-primary); color: #f8f9fa; }
+    footer a { color: #f8f9fa; text-decoration: none; }
+    footer a:hover { color: var(--tppc-secondary); }
+    /* Overlay Styling */
+    .form-overlay {
+      background: rgba(241, 235, 235, 0.6);
+      position: absolute;
+      top:0; left:0;
+      width:100%; height:100%;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="img/tppcLOGO.png" alt="TPPC Logo" class="me-2" style="height:45px;">
+      <strong>TPPC</strong>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <nav class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="get-orders.html">Get Orders</a></li>
+        <li class="nav-item"><a class="nav-link" href="get-quotes.html">Get Quotes</a></li>
+        <li class="nav-item"><a class="nav-link" href="all-products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="get-guided.html">Guided</a></li>
+        <li class="nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact-us.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Order Form Section with Background -->
+<section class="form-section" 
+  style="background: url('img/portfolio/5_.jpg') no-repeat center center/cover;">
+  
+  <!-- Light Overlay -->
+  <div class="form-overlay"></div>
+
+  <div class="container position-relative">
+    <h2 class="text-center fw-bold mb-4">Place Your Order</h2>
+    <p class="text-center mb-5">Fill in the details below and upload your design files. Our team will get back to you shortly.</p>
+    
+    <form action="submit-order.php" method="POST" enctype="multipart/form-data" class="p-4 shadow rounded bg-white">
+      
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label fw-bold">Full Name</label>
+          <input type="text" name="name" class="form-control" required>
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label class="form-label fw-bold">Email</label>
+          <input type="email" name="email" class="form-control" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label fw-bold">Phone Number</label>
+          <input type="text" name="phone" class="form-control" required>
+        </div>
+        <div class="col-md-6 mb-3">
+          <label class="form-label fw-bold">Product</label>
+          <select name="product" class="form-select" required>
+            <option value="">-- Select Product --</option>
+            <option value="Flyers">Flyers</option>
+            <option value="Banners">Banners</option>
+            <option value="Packaging">Packaging</option>
+            <option value="Invites">Invitations</option>
+            <option value="Brochures">Brochures</option>
+            <option value="Business Cards">Business Cards</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label fw-bold">Quantity</label>
+          <input type="number" name="quantity" class="form-control" required>
+        </div>
+        <div class="col-md-6 mb-3">
+          <label class="form-label fw-bold">Size</label>
+          <input type="text" name="size" class="form-control" placeholder="e.g. A5, A4, 3x6ft" required>
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label fw-bold">Order Details</label>
+        <textarea name="details" class="form-control" rows="4" placeholder="Describe your design or special requirements..." required></textarea>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label fw-bold">Upload Your Design Files</label>
+        <input type="file" name="design[]" class="form-control" multiple>
+        <small class="text-muted">Accepted: JPG, PNG, PDF (Max 10MB per file)</small>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-lg w-100">Submit Order</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-5 mt-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <h5>Contact Us</h5>
+        <p>
+          <strong>Address:</strong> Alajo, Adjacent Fon Papers<br>
+          <strong>Mail:</strong> P.O. Box MD 335, Madina, Accra-Ghana<br>
+          <strong>Phone:</strong> +233 244 470 246 / 209 631 509<br>
+          <strong>Email:</strong> <a href="mailto:info@theprintpalaceconsult.com">info@theprintpalaceconsult.com</a>
+        </p>
+      </div>
+      <div class="col-md-4">
+        <h5>Follow Us</h5>
+        <a href="https://www.facebook.com/ppgghana" class="me-3"><i class="bi bi-facebook fs-4"></i></a>
+        <a href="#" class="me-3"><i class="bi bi-twitter fs-4"></i></a>
+        <a href="#" class="me-3"><i class="bi bi-linkedin fs-4"></i></a>
+        <a href="#"><i class="bi bi-rss fs-4"></i></a>
+      </div>
+      <div class="col-md-4">
+        <h5>About Us</h5>
+        <p>At TPPC, we say: if you can think it, we can print it. Whatever your printing requirements, we deliver with excellence and creativity.</p>
+      </div>
+    </div>
+    <div class="text-center mt-4">
+      <small>&copy; 2025 The Print Palace Consult. All Rights Reserved. Powered by GodzillaNetworks.</small>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

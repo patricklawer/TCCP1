@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Print Palace Consult</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="css/bootstrap.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link href="css/custom.css" rel="stylesheet">
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700,600,800" rel="stylesheet">
+  <link rel="stylesheet" href="css/font-awesome.min.css">
+
+  <style>
+    /* Section Styling */
+
+	.navbar {
+      background-color: #003366 !important;
+     }
+
+    .guideline-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 25px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 15px rgba(1, 18, 253, 0.08);
+      transition: transform 0.3s ease;
+    }
+    .guideline-card:hover {
+      transform: translateY(-5px);
+    }
+    .guideline-card h3 {
+      margin-bottom: 20px;
+      font-weight: 700;
+      border-left: 5px solid #007bff;
+      padding-left: 10px;
+    }
+
+    /* List with icons */
+    .guideline-card ul li {
+      font-size: 16px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      transition: color 0.3s;
+    }
+    .guideline-card ul li i {
+      margin-right: 10px;
+      font-size: 18px;
+      transition: color 0.3s;
+    }
+    .guideline-card ul li:hover i {
+      color: #007bff !important;
+    }
+
+    /* Footer Styling */
+    footer {
+      background: #003366;
+      color: #ccc;
+    }
+    footer h5 {
+      font-weight: 700;
+      margin-bottom: 15px;
+      color: #fff;
+    }
+    footer a {
+      color: #ccc;
+      transition: color 0.3s;
+    }
+    footer a:hover {
+      color: #007bff;
+    }
+    footer .fa {
+      transition: transform 0.3s, color 0.3s;
+    }
+    footer .fa:hover {
+      color: #007bff;
+      transform: scale(1.2);
+    }
+    footer small {
+      color: #999;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="navbar navbar-inverse navbar-fixed-top" role="banner">
+    <div class="container">
+      <div class="navbar-header">
+        <a class="navbar-brand" href="index.html">
+          <img src="img/tppcLOGO.png" alt="TPPC Logo">
+          <b>&nbsp;&nbsp;&nbsp;TPPC</b>
+        </a>
+      </div>
+      <div class="collapse navbar-collapse">
+        <ul class="nav navbar-nav navbar-right">
+          <li><a href="index.html">TPPC Home</a></li>
+          <li><a href="get-orders.html">Get Orders</a></li>
+          <li><a href="get-quotes.html">Get Quotes</a></li>
+          <li><a href="all-products.html">All Products</a></li>
+          <li class="active"><a href="get-guided.html">Get Guided</a></li>
+          <li><a href="about-us.html">About Us</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact-us.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+  <!-- /Header -->
+
+  <!-- Hero / Breadcrumb -->
+  <div class="section section-breadcrumbs text-center py-5 bg-light">
+    <div class="container">
+      <h1 class="fw-bold">Get Guided</h1>
+    </div>
+  </div>
+
+  <!-- Get Guided Section -->
+  <section class="section py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-12 mb-4">
+          <img class="img-responsive" src="img/slides/guide.png" alt="Guided Printing Banner">
+        </div>
+
+        <div class="col-sm-12">
+          <h2 class="fw-bold mb-4">Get Guided</h2>
+          <p class="mb-5">
+            As number one print professionals, we guide our clients in preparing their artworks for print.
+            Our aim is to ensure the best quality and avoid unnecessary costs or delays.
+          </p>
+        </div>
+
+        <!-- Cards -->
+        <div class="col-md-6">
+          <div class="guideline-card">
+            <h3>Artwork & Print Guidelines</h3>
+            <ul class="list-unstyled">
+              <li><i class="fa fa-check-circle text-success"></i> Convert fonts to paths, curves, or outlines.</li>
+              <li><i class="fa fa-check-circle text-success"></i> Save images as high-quality EPS or JPEG.</li>
+              <li><i class="fa fa-check-circle text-success"></i> Use CMYK or grayscale formats (not RGB).</li>
+              <li><i class="fa fa-check-circle text-success"></i> Scan images at 300dpi at 25% of actual size.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="guideline-card">
+            <h3>Recommended Software</h3>
+            <ul class="list-unstyled">
+              <li><i class="fa fa-desktop text-primary"></i> Macromedia Freehand MX</li>
+              <li><i class="fa fa-desktop text-primary"></i> Adobe Illustrator CS5</li>
+              <li><i class="fa fa-desktop text-primary"></i> Adobe InDesign CS5</li>
+              <li><i class="fa fa-desktop text-primary"></i> Adobe Photoshop CS5</li>
+              <li><i class="fa fa-desktop text-primary"></i> Adobe Acrobat PDF</li>
+              <li><i class="fa fa-desktop text-primary"></i> CorelDraw X4, 5, 6 & 7</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="guideline-card">
+            <h3>Colour Management</h3>
+            <ul class="list-unstyled">
+              <li><i class="fa fa-paint-brush text-warning"></i> Provide Epson, Chromalin, or Irises proofs.</li>
+              <li><i class="fa fa-paint-brush text-warning"></i> Share Pantone references and CMYK values.</li>
+              <li><i class="fa fa-paint-brush text-warning"></i> Submit printed samples if available.</li>
+            </ul>
+            <p><i class="fa fa-info-circle text-info"></i> Always request a colour strike before production.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="guideline-card">
+            <h3>Delivery of Final Artwork</h3>
+            <ul class="list-unstyled">
+              <li><i class="fa fa-usb text-secondary"></i> CD, DVD, USB Flash drives</li>
+              <li><i class="fa fa-envelope text-danger"></i> Email (files smaller than 10MB)</li>
+              <li><i class="fa fa-server text-success"></i> FTP:
+                <a href="ftp://files.theprintpalaceconsult.com">files.theprintpalaceconsult.com</a> 
+                (Username: client | Password: TPPC)
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5><i class="fa fa-map-marker text-danger"></i> Contact Us</h5>
+          <p>
+            <strong>Address:</strong> Alajo, Adjacent Fon Papers<br>
+            <strong>Mail:</strong> P.O. Box MD 335, Madina, Accra-Ghana<br>
+            <strong>Phone:</strong> +233 244 470 246 / 209 631 509<br>
+            <strong>Email:</strong>
+            <a href="mailto:info@theprintpalaceconsult.com">info@theprintpalaceconsult.com</a>
+          </p>
+        </div>
+        <div class="col-md-4">
+          <h5><i class="fa fa-share-alt text-info"></i> Follow Us</h5>
+          <a href="https://www.facebook.com/ppgghana" class="me-3"><i class="fa fa-facebook fa-lg"></i></a>
+          <a href="#"><i class="fa fa-twitter fa-lg me-3"></i></a>
+          <a href="#"><i class="fa fa-linkedin fa-lg me-3"></i></a>
+          <a href="#"><i class="fa fa-rss fa-lg"></i></a>
+        </div>
+        <div class="col-md-4">
+          <h5><i class="fa fa-info-circle text-warning"></i> About Us</h5>
+          <p>
+            At TPPC, we say: <em>If you can think it, we can print it.</em>
+            Whatever your printing requirements, we deliver with excellence and creativity.
+          </p>
+        </div>
+      </div>
+      <div class="text-center mt-4">
+        <small>&copy; 2025 The Print Palace Consult. All Rights Reserved.
+          Powered by <a href="http://www.godzillanetworks.com">GodzillaNetworks</a>.
+        </small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+</body>
+</html>

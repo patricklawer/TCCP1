@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Get a custom printing quote from The Print Palace Consult (TPPC). Flyers, banners, packaging, invites & more.">
+  <meta name="author" content="The Print Palace Consult">
+
+  <title>The Print Palace Consult - Get Quote</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/custom.css">
+
+  <style>
+    body {
+      font-family: 'Open Sans', sans-serif;
+    }
+    header.navbar {
+      background-color: #003366;
+    }
+    header .navbar-brand img {
+      height: 40px;
+    }
+    .hero-section {
+      position: relative;
+      background: url('img/slides/4.jpg') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero-overlay {
+      background: rgba(0, 0, 0, 0.6);
+      position: absolute;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    .form-section {
+      background: #f9f9f9;
+      padding: 50px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #003366;
+      color: #bbb;
+      padding: 40px 0;
+    }
+    footer h3 {
+      color: white;
+    }
+    footer a {
+      color: #bbb;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="img/tppcLOGO.png" alt="TPPC Logo"> <b>TPPC</b>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">TPPC Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="get-orders.html">Get Orders</a></li>
+          <li class="nav-item active"><a class="nav-link" href="get-quotes.html">Get Quotes</a></li>
+          <li class="nav-item"><a class="nav-link" href="all-products.html">All Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="get-guided.html">Get Guided</a></li>
+          <li class="nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact-us.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+<div class="hero-section" style="background: url('img/bb22.png') no-repeat center center/cover; position: relative; height: 450px;">
+  <!-- Overlay -->
+  <div style="background: rgba(0, 0, 0, 0.4); position: absolute; top:0; left:0; width:100%; height:100%;"></div>
+  
+  <!-- Content -->
+  <div class="hero-content text-center text-white" style="position: relative; z-index: 1; top: 50%; transform: translateY(-50%);">
+    <h1 class="fw-bold">Get a Custom Quote</h1>
+    <p class="lead">Tell us your needs and we’ll get back with a tailored solution.</p>
+  </div>
+</div>
+
+
+  <!-- Quote Form -->
+  <div class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="form-section">
+          <h2 class="text-center mb-4">Request Your Quote</h2>
+          <form id="quoteForm" action="send-quote.php" method="post">
+            <div class="mb-3">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="name" name="name" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="email" name="email" required>
+            </div>
+            <div class="mb-3">
+              <label for="web" class="form-label">Website (Optional)</label>
+              <input type="url" class="form-control" id="web" name="web">
+            </div>
+            <div class="mb-3">
+              <label for="comments" class="form-label">Message</label>
+              <textarea class="form-control" id="comments" name="comments" rows="6" required></textarea>
+            </div>
+            <div class="text-center">
+              <button type="submit" class="btn btn-primary btn-lg">Send Quote Request</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h3>Contact Us</h3>
+          <p>
+            <b>Address:</b> Alajo, adjacent Fon Papers <br>
+            <b>Mail:</b> P.O. Box MD 335, Madina, Accra-Ghana <br>
+            <b>Phone:</b> +233 (0)244 470 246 / (0)209 631 509 <br>
+            <b>Email:</b> <a href="mailto:info@theprintpalaceconsult.com">info@theprintpalaceconsult.com</a>
+          </p>
+        </div>
+        <div class="col-md-4">
+          <h3>Follow Us</h3>
+          <p>Stay connected on our social media channels.</p>
+          <a href="#"><i class="bi bi-facebook fs-3 me-3"></i></a>
+          <a href="#"><i class="bi bi-twitter fs-3 me-3"></i></a>
+          <a href="#"><i class="bi bi-linkedin fs-3 me-3"></i></a>
+          <a href="#"><i class="bi bi-rss fs-3"></i></a>
+        </div>
+        <div class="col-md-4">
+          <h3>About Our Company</h3>
+          <p>TPPC provides all you need in print solutions. If you can think it, we can print it. Whatever your printing needs, we’re here to deliver.</p>
+        </div>
+      </div>
+      <div class="text-center mt-4">
+        <small>&copy; 2025 The Print Palace Consult. Powered by GodzillaNetworks.</small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
